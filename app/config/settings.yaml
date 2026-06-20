@@ -1,0 +1,13 @@
+app:
+  name: "Proyecto Ficus"
+  version: "0.6.0"
+  environment: "local"
+
+database:
+  driver: "sqlite"
+  path: "app/data/ficus.sqlite"
+
+exports:
+  directory: "exports"
+  excel_enabled: true
+  pdf_enabled: true
